@@ -14,7 +14,7 @@
 - [ ] Display distances in feet works (set via mod settings)
 - [ ] Display distances in meters works (set via mod settings)
 - [ ] Display distances in car lengths works  (set via mod settings)
-- [ ] When "enable debug" is off (set via mod settings), the messages are clear and have no typos
+- [ ] When "enable debug" is off (set via mod settings), the messages are clear, free from typos, and not too verbose
 - [ ] Release handbrakes button works
 - [ ] Couple air button works
 - [ ] Yard AI "INF" button sends 1,000,000 cars request and train starts moving
