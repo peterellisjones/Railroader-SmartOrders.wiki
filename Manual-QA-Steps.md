@@ -18,4 +18,4 @@
 - [ ] Release handbrakes button works
 - [ ] Couple air button works
 - [ ] Yard AI "INF" button sends 1,000,000 cars request and train starts moving
-- [ ] When pass fusee and release handbrakes and couple air buttons are showing on the UI, there is enough space
+- [ ] When pass fusee and release handbrakes and couple air buttons are showing on the UI, there is enough space and no overlapping UI elements
