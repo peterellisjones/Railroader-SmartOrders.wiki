@@ -1,15 +1,15 @@
 - [ ] Train going forward with many cars before engine (eg ECCCC ->)
-	- [ ] Approach switch works with N > 1
-	- [ ] Clear under works with N == 1
-	- [ ] Clear ahead works with N > 1
+	- [ ] Approach switch works with N == 1 and N > 1
+	- [ ] Clear under works withh N == 1 and N > 1
+	- [ ] Clear ahead works withh N == 1 and N > 1
 - [ ] Train going forward with many cars after engine (eg CCCCCE ->)
-	- [ ] Approach switch works with N > 1
-	- [ ] Clear under works with N == 1
-	- [ ] Clear ahead works with N > 1
+	- [ ] Approach switch works (any N)
+	- [ ] Clear under works with (any N)
+	- [ ] Clear ahead works with (any N)
 - [ ] Train going backwards with many cars before and after engine (eg CCCECCC <-)
-	- [ ] Approach switch works with N > 1
-	- [ ] Clear under works with N == 1
-	- [ ] Clear ahead works with N > 1
+	- [ ] Approach switch works (any N)
+	- [ ] Clear under works (any N)
+	- [ ] Clear ahead works (any N)
 - [ ] When stopping on the exit of a switch, the AI adds extra space to leave the other track free
 - [ ] Display distances in feet works (set via mod settings)
 - [ ] Display distances in meters works (set via mod settings)
