@@ -11,9 +11,10 @@
 	- [ ] Clear under works (any N)
 	- [ ] Clear ahead works (any N)
 - [ ] When stopping on the exit of a switch, the AI adds extra space to leave the other track free
-- [ ] Display distances in feet works (set via mod settings)
-- [ ] Display distances in meters works (set via mod settings)
-- [ ] Display distances in car lengths works  (set via mod settings)
+- [ ] All measurement units work
+  - [ ] Distances in feet works (set via mod settings)
+  - [ ] Distances in meters works (set via mod settings)
+  - [ ] Distances in car lengths works  (set via mod settings)
 - [ ] When "enable debug" is off (set via mod settings), the messages are clear, free from typos, and not too verbose
 - [ ] Release handbrakes button works
 - [ ] Couple air button works
