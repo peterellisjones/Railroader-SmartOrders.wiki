@@ -11,9 +11,10 @@
 	- [ ] Clear under works with N == 1
 	- [ ] Clear ahead works with N > 1
 - [ ] When stopping on the exit of a switch, the AI adds extra space to leave the other track free
-- [ ] Display distances in feet works
-- [ ] Display distances in meters works
-- [ ] Display distances in car lengths works 
+- [ ] Display distances in feet works (set via mod settings)
+- [ ] Display distances in meters works (set via mod settings)
+- [ ] Display distances in car lengths works  (set via mod settings)
+- [ ] When "enable debug" is off (set via mod settings), the messages are clear and have no typos
 - [ ] Release handbrakes button works
 - [ ] Couple air button works
 - [ ] Yard AI "INF" button sends 1,000,000 cars request and train starts moving
