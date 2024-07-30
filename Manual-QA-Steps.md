@@ -1,0 +1,20 @@
+- [ ] Train going forward with many cars before engine
+	- [ ] Approach switch works with N > 1
+	- [ ] Clear under works with N == 1
+	- [ ] Clear ahead works with N > 1
+- [ ] Train going forward with many cars after engine
+	- [ ] Approach switch works with N > 1
+	- [ ] Clear under works with N == 1
+	- [ ] Clear ahead works with N > 1
+- [ ] Train going backwards with many cars before engine
+	- [ ] Approach switch works with N > 1
+	- [ ] Clear under works with N == 1
+	- [ ] Clear ahead works with N > 1
+- [ ] When stopping on the exit of a switch, the AI adds extra space to leave the other track free
+- [ ] Display distances in feet works
+- [ ] Display distances in meters works
+- [ ] Display distances in car lengths works 
+- [ ] Release handbrakes button works
+- [ ] Couple air button works
+- [ ] Yard AI "INF" button sends 1,000,000 cars request and train starts moving
+- [ ] When pass fusee and release handbrakes and couple air buttons are showing on the UI, there is enough space
