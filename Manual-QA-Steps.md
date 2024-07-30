@@ -1,12 +1,12 @@
-- [ ] Train going forward with many cars before engine
+- [ ] Train going forward with many cars before engine (eg ECCCC ->)
 	- [ ] Approach switch works with N > 1
 	- [ ] Clear under works with N == 1
 	- [ ] Clear ahead works with N > 1
-- [ ] Train going forward with many cars after engine
+- [ ] Train going forward with many cars after engine (eg CCCCCE ->)
 	- [ ] Approach switch works with N > 1
 	- [ ] Clear under works with N == 1
 	- [ ] Clear ahead works with N > 1
-- [ ] Train going backwards with many cars before engine
+- [ ] Train going backwards with many cars before and after engine (eg CCCECCC <-)
 	- [ ] Approach switch works with N > 1
 	- [ ] Clear under works with N == 1
 	- [ ] Clear ahead works with N > 1
